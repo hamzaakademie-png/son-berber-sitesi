@@ -1,0 +1,107 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+<meta charset="UTF-8">
+<title>Ürün Ekle</title>
+<link rel="stylesheet" href="../css/bootstrap.min.css">
+
+<style>
+
+    body {
+        margin: 0;
+        height: 100vh;
+        background: #f3f3f3;
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        font-family: "Segoe UI", sans-serif;
+    }
+
+    .container-box {
+        background: white;
+        width: 750px;
+        padding: 35px 40px;
+        border-radius: 14px;
+        box-shadow: 0 0 25px rgba(0,0,0,0.15);
+    }
+
+    .title {
+        border-left: 6px solid #000;
+        padding-left: 15px;
+        margin-bottom: 25px;
+    }
+
+    .form-control {
+        border-radius: 8px;
+        height: 45px;
+    }
+
+    textarea.form-control {
+        height: auto;
+        min-height: 120px;
+    }
+
+    .btn-save {
+        height: 48px;
+        border-radius: 8px;
+        font-size: 17px;
+        font-weight: 600;
+    }
+
+</style>
+
+</head>
+
+<body>
+
+<div class="container-box">
+
+    <div class="title">
+        <h2 style="font-weight: 800;">Ürün Ekle</h2>
+        <span style="color:#666;">Yeni ürün bilgilerini girerek sisteme ekleyin.</span>
+    </div>
+
+    <form onsubmit="kaydet(); return false;">
+
+        <div class="mb-4">
+            <label><strong>Ürün Adı</strong></label>
+            <input type="text" class="form-control" placeholder="Örn: Saç Şekillendirici Wax" required>
+        </div>
+
+        <div class="mb-4">
+            <label><strong>Ürün Açıklaması</strong></label>
+            <textarea class="form-control" placeholder="Ürünle ilgili açıklama yazınız..." required></textarea>
+        </div>
+
+        <div class="row">
+            <div class="col-md-6 mb-4">
+                <label><strong>Fiyat (₺)</strong></label>
+                <input type="number" class="form-control" placeholder="Örn: 120" required>
+            </div>
+
+            <div class="col-md-6 mb-4">
+                <label><strong>Stok Adedi</strong></label>
+                <input type="number" class="form-control" placeholder="Örn: 50">
+            </div>
+        </div>
+
+        <div class="mb-4">
+            <label><strong>Ürün Görseli</strong></label>
+            <input type="file" class="form-control">
+        </div>
+
+        <button class="btn btn-dark btn-save btn-block mb-2">💾 Kaydet</button>
+        <a href="admin-panel.html" class="btn btn-secondary btn-block">← Panele Dön</a>
+
+    </form>
+
+</div>
+
+<script>
+function kaydet(){
+    alert("Ürün başarıyla kaydedildi! (Simülasyon)");
+}
+</script>
+
+</body>
+</html>

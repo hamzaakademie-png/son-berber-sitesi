@@ -1,0 +1,190 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Saç Hizmetleri - BarbarX</title>
+
+    <!-- CSS -->
+    <link href="css/style.css" rel="stylesheet">
+    <link href="https://stackpath.bootstrapcdn.com/bootstrap/4.4.1/css/bootstrap.min.css" rel="stylesheet">
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/5.15.4/css/all.min.css" rel="stylesheet">
+
+    <style>
+        body { background:#f5f5f5; }
+
+        /* NAVBAR SOSYAL MEDYA */
+        .navbar-social a {
+            color: #ffffff !important;
+            font-size: 20px;
+            margin-left: 18px;
+            transition: 0.3s;
+        }
+        .navbar-social a:hover {
+            color: #D5B981 !important;
+        }
+
+        .service-box {
+            background: white;
+            border-radius: 12px;
+            padding: 25px;
+            box-shadow: 0 4px 15px rgba(0,0,0,0.12);
+        }
+
+        .price-box {
+            background:#343A40;
+            color:white;
+            padding: 18px;
+            border-radius:10px;
+            text-align:center;
+            font-size:22px;
+            font-weight:600;
+            margin-top:20px;
+        }
+
+        img.service-img {
+            max-width: 600px;
+            display: block;
+            margin: auto;
+            border-radius: 12px;
+            box-shadow: 0 6px 25px rgba(0,0,0,0.25);
+        }
+    </style>
+</head>
+
+<body>
+
+<!-- Top Bar Start -->
+<div class="top-bar d-none d-md-block">
+    <div class="container-fluid">
+        <div class="row">
+            <div class="col-md-6">
+                <div class="top-bar-left">
+                    <div class="text">
+                        <h2>8:00 - 21:00</h2>
+                        <p>pazartesi - cuma</p>
+                    </div>
+                    <div class="text">
+                        <h2>+90 555 555 55 55</h2>
+                        <p>Arayınız</p>
+                    </div>
+                </div>
+            </div>
+            <div class="col-md-6">
+                <div class="top-bar-right">
+                    <div class="social">
+                        <a href="#"><i class="fab fa-twitter"></i></a>
+                        <a href="#"><i class="fab fa-facebook-f"></i></a>
+                        <a href="#"><i class="fab fa-linkedin-in"></i></a>
+                        <a href="#"><i class="fab fa-instagram"></i></a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</div>
+<!-- Top Bar End -->
+
+<!-- NAVBAR -->
+<nav class="navbar navbar-expand-lg navbar-dark" 
+     style="background:#1d2434; padding-top:8px; padding-bottom:8px;">
+    <div class="container-fluid">
+
+        <!-- LOGO -->
+        <a href="index.html" class="navbar-brand" style="font-size:28px; font-weight:700;">
+            Barbar<span style="color:#ffffff;">X</span>
+        </a>
+
+        <!-- Mobil Menü -->
+        <button type="button" class="navbar-toggler" data-toggle="collapse" data-target="#navbarCollapse">
+            <span class="navbar-toggler-icon"></span>
+        </button>
+
+        <!-- MENÜ + SOSYAL -->
+        <div class="collapse navbar-collapse justify-content-between" id="navbarCollapse">
+
+            <!-- MENÜ ORTADA -->
+            <div class="navbar-nav mx-auto" style="text-align:center;">
+
+                <a href="index.html" class="nav-item nav-link mx-3">ANA SAYFA</a>
+                <a href="about.html" class="nav-item nav-link mx-3">HAKKIMIZDA</a>
+
+               <a href="mission-vision.html" class="nav-item nav-link mx-3" 
+   style="white-space: nowrap !important;">
+    MİSYON & VİZYON
+</a>
+
+                  
+               
+
+                <!-- Dropdown 1 -->
+                <div class="nav-item dropdown mx-3">
+                    <a href="#" class="nav-link dropdown-toggle" data-toggle="dropdown">ÜRÜNLERİMİZ</a>
+                    <div class="dropdown-menu">
+                        <a href="hair-services.html" class="dropdown-item">Saç Hizmetleri</a>
+                        <a href="beard-services.html" class="dropdown-item">Sakal Hizmetleri</a>
+                        <a href="skincare-services.html" class="dropdown-item">Cilt Bakımı</a>
+                    </div>
+                </div>
+
+                <!-- Dropdown 2 -->
+                <div class="nav-item dropdown mx-3">
+                    <a href="#" class="nav-link dropdown-toggle" data-toggle="dropdown">BİRİMLERİMİZ</a>
+                    <div class="dropdown-menu">
+                        <a href="customer-relations.html" class="dropdown-item">Müşteri İlişkileri</a>
+                        <a href="team.html" class="dropdown-item">Berber Ekibi</a>
+                    </div>
+                </div>
+
+                <a href="announcements.html" class="nav-item nav-link mx-3">DUYURULAR</a>
+                <a href="charts.html" class="nav-item nav-link mx-3">İSTATİSTİKLER</a>
+                <a href="contact.html" class="nav-item nav-link mx-3">İLETİŞİM</a>
+                <a href="admin-giris.html" class="nav-item nav-link mx-3">ADMİN PANELİ</a>
+
+            </div>
+
+            
+
+        </div>
+
+    </div>
+</nav>
+
+
+<!-- SAYFA İÇERİĞİ -->
+<div class="container mt-5">
+    <div class="service-box">
+
+        <h1 class="text-center mb-4" style="font-weight:700;">Saç Hizmetleri</h1>
+
+        <img src="img/service-1.jpg" class="service-img mb-4" alt="Saç Hizmeti">
+
+        <p class="lead text-center">
+            BarbarX olarak modern erkek stilinin tüm ihtiyaçlarını karşılayan profesyonel saç kesimi hizmetleri sunuyoruz.
+            Her yüz tipine ve her stile göre kişiye özel bir tasarım uygulayarak en iyi görünümü hedefliyoruz.
+        </p>
+
+        <hr>
+
+        <h3 class="mt-4">Hizmet Özellikleri</h3>
+        <ul style="font-size:18px;">
+            <li>✔ Yüz şekline özel saç modeli belirleme</li>
+            <li>✔ Modern & klasik kesim teknikleri</li>
+            <li>✔ Profesyonel fön ve şekillendirme</li>
+            <li>✔ Saç yıkama + saç derisi masajı</li>
+            <li>✔ Saç sağlığı değerlendirmesi ve bakım önerileri</li>
+        </ul>
+
+        <div class="price-box">
+            Saç Kesim Fiyatı: <span style="color:#D5B981;">250 TL</span>
+        </div>
+
+    </div>
+</div>
+
+<!-- JS -->
+<script src="https://code.jquery.com/jquery-3.4.1.min.js"></script>
+<script src="https://stackpath.bootstrapcdn.com/bootstrap/4.4.1/js/bootstrap.bundle.min.js"></script>
+
+</body>
+</html>

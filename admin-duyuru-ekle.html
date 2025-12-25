@@ -1,0 +1,103 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+<meta charset="UTF-8">
+<title>Duyuru Ekle</title>
+<link rel="stylesheet" href="../css/bootstrap.min.css">
+
+<style>
+
+    body {
+        margin: 0;
+        height: 100vh;
+        background: #f3f3f3;
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        font-family: "Segoe UI", sans-serif;
+    }
+
+    .container-box {
+        background: white;
+        width: 750px;
+        padding: 35px 40px;
+        border-radius: 14px;
+        box-shadow: 0 0 25px rgba(0,0,0,0.15);
+    }
+
+    .title {
+        border-left: 6px solid #000;
+        padding-left: 15px;
+        margin-bottom: 25px;
+    }
+
+    .form-control {
+        border-radius: 8px;
+        height: 45px;
+    }
+
+    textarea.form-control {
+        height: auto;
+        min-height: 120px;
+    }
+
+    .btn-save {
+        height: 48px;
+        border-radius: 8px;
+        font-size: 17px;
+        font-weight: 600;
+    }
+
+</style>
+
+</head>
+
+<body>
+
+<div class="container-box">
+
+    <!-- SOLDA BAŞLIK, SAĞDA FORM HAVASI VERİYOR -->
+    <div class="title">
+        <h2 style="font-weight: 800;">Duyuru Ekle</h2>
+        <span style="color:#666;">Yeni duyuru tanımlayın ve sisteme ekleyin.</span>
+    </div>
+
+    <form onsubmit="kaydet(); return false;">
+
+        <div class="mb-4">
+            <label><strong>Duyuru Başlığı</strong></label>
+            <input type="text" class="form-control" placeholder="Örn: Yaz İndirimi Başladı" required>
+        </div>
+
+        <div class="mb-4">
+            <label><strong>Duyuru İçeriği</strong></label>
+            <textarea class="form-control" placeholder="Duyuru detaylarını giriniz..." required></textarea>
+        </div>
+
+        <div class="row">
+            <div class="col-md-6 mb-4">
+                <label><strong>PDF Dosyası</strong></label>
+                <input type="file" class="form-control">
+            </div>
+
+            <div class="col-md-6 mb-4">
+                <label><strong>Görsel Ekle</strong></label>
+                <input type="file" class="form-control">
+            </div>
+        </div>
+
+        <button class="btn btn-dark btn-save btn-block mb-2">💾 Kaydet</button>
+        <a href="admin-panel.html" class="btn btn-secondary btn-block">← Panele Dön</a>
+
+    </form>
+
+</div>
+
+<script>
+function kaydet(){
+    alert("Duyuru başarıyla kaydedildi! (Simülasyon)");
+}
+</script>
+
+</body>
+</html>
